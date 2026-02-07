@@ -1,0 +1,52 @@
+[
+  {
+    "title": "random book",
+    "author": "random author",
+    "image": "https://www.shutterstock.com/image-photo/book-open-pages-close-up-600nw-2562942291.jpg",
+    "id": 1,
+    "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.",
+    "pageCount": 200,
+    "publisher": "random publisher",
+    "price": 100
+  },
+  {
+    "title": "random book",
+    "author": "random author",
+    "image": "https://www.shutterstock.com/image-photo/book-open-pages-close-up-600nw-2562942291.jpg",
+    "id": 2,
+    "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.",
+    "pageCount": 200,
+    "publisher": "random publisher",
+    "price": 100
+  },
+  {
+    "title": "random book",
+    "author": "random author",
+    "image": "https://www.shutterstock.com/image-photo/book-open-pages-close-up-600nw-2562942291.jpg",
+    "id": 3,
+    "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.",
+    "pageCount": 200,
+    "publisher": "random publisher",
+    "price": 100
+  },
+  {
+    "title": "random book",
+    "author": "random author",
+    "image": "https://www.shutterstock.com/image-photo/book-open-pages-close-up-600nw-2562942291.jpg",
+    "id": 4,
+    "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.",
+    "pageCount": 200,
+    "publisher": "random publisher",
+    "price": 100
+  },
+  {
+    "title": "random book",
+    "author": "random author",
+    "image": "https://www.shutterstock.com/image-photo/book-open-pages-close-up-600nw-2562942291.jpg",
+    "id": 5,
+    "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.",
+    "pageCount": 200,
+    "publisher": "random publisher",
+    "price": 100
+  }
+]
